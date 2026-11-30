@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { BadgeCheck, CircleAlert } from "lucide-react";
 import { ProductPurchaseOptions } from "@/components/site/ProductPurchaseOptions";
 import { HeroPickCTA } from "@/components/site/HeroPickCTA";
+import { BelowTargetSection } from "@/components/site/BelowTargetSection";
 import { FAIR_PRICES, formatBRL, goodDealFor, type FairPriceId } from "@/lib/fair-prices";
 
 // Fichas: reviews do site. Preços-alvo editoriais em src/lib/fair-prices.ts;
@@ -203,6 +204,8 @@ function MelhoresCustoBeneficio() {
             </article>
           ))}
         </div>
+
+        <BelowTargetSection pageType="guia" placement="cb_abaixo_teto" className="mt-14" />
 
         <section aria-labelledby="comparar" className="mt-14">
           <h2 id="comparar" className="text-2xl font-extrabold text-[#0F3F4A] sm:text-3xl">
