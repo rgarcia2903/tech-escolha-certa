@@ -1,10 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OlderModelVerdict } from "@/components/site/OlderModelVerdict";
-import { fairPriceDescription, fairPriceTitle } from "@/lib/fair-prices";
+import { fairPriceDescription } from "@/lib/fair-prices";
 
 // Ficha: Apple (lançamento em 07/09/2022). iOS 27 compatível com iPhone 11 e posteriores
 // (AppleInsider, 08/06/2026). Apple Intelligence exige iPhone 15 Pro, linha 16 ou mais novo.
-const PAGE_TITLE = fairPriceTitle("iphone-14");
+// Título próprio: as buscas são "compensa comprar o iPhone 14 em 2026" (Search Console, nov/2026).
+const PAGE_TITLE = "Compensa comprar o iPhone 14 em 2026? Só abaixo de R$ 2.600";
 const PAGE_DESCRIPTION = fairPriceDescription("iphone-14");
 
 export const Route = createFileRoute("/review/iphone-14")({

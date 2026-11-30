@@ -31,9 +31,9 @@ import { Badge } from "@/components/site/ui";
 
 const CANONICAL = "https://techescolhacerta.com.br/guia/melhores-celulares-para-jogos-ate-2000";
 
-const PAGE_TITLE = "Melhor celular para jogos até R$ 2.000 em 2026: top 3 e qual comprar";
+const PAGE_TITLE = "Celular gamer até R$ 2.000 em 2026: os 3 melhores para jogar";
 const PAGE_DESCRIPTION =
-  "Moto G86, Redmi Note 15 5G ou Galaxy A36? Ranking de 2026 por desempenho em jogos, tela e bateria, com até quanto pagar e quando vale esticar para o Poco X7 Pro.";
+  "O Moto G86 5G é o celular gamer mais completo até R$ 2.000. Veja o ranking com Redmi Note 15 5G e Galaxy A36, até quanto pagar em cada um e quando vale esticar.";
 
 export const Route = createFileRoute("/guia/melhores-celulares-para-jogos-ate-2000")({
   head: () => ({
