@@ -18,11 +18,13 @@ const PICKS = [
     reviewPath: "/review/moto-g-max",
   },
   {
-    id: "galaxy-s25-fe",
+    // 30/11/2026: no ML o S25 (R$ 3.499, teto R$ 3.900) estava mais barato que o S25 FE (R$ 3.693, teto R$ 3.000).
+    // Voltar ao S25 FE se ele cair abaixo do S25.
+    id: "galaxy-s25",
     label: "Melhor acima de R$ 2.000",
-    name: "Galaxy S25 FE",
-    why: "Linha S com teleobjetiva, IP68 e sete anos de atualizações.",
-    reviewPath: "/review/galaxy-s25-fe",
+    name: "Galaxy S25",
+    why: "Snapdragon 8 Elite, teleobjetiva de 3x, IP68 e sete anos de atualizações, num corpo compacto.",
+    reviewPath: "/review/galaxy-s25",
   },
 ];
 
@@ -34,7 +36,7 @@ export function TodayPicks() {
         Nossas escolhas de hoje
       </h2>
       <p className="mt-2 text-sm text-slate-600">
-        Uma recomendação por faixa de preço, com até quanto vale pagar. Atualizado em outubro de 2026.
+        Uma recomendação por faixa de preço, com até quanto vale pagar. Atualizado em novembro de 2026.
       </p>
       <div className="mt-5 grid gap-5 lg:grid-cols-3">
         {PICKS.map((p) => (
