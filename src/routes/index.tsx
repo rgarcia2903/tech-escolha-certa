@@ -2,6 +2,7 @@ import { TodayPicks } from "@/components/site/TodayPicks";
 import { HOME_PRODUCT_IDS, STOREFRONT_PRODUCT_IDS } from "@/lib/editorial-policy";
 import { getProduct } from "@/lib/product-catalog";
 import { EditorialSelection } from "@/components/site/EditorialSelection";
+import { daysUntilBlackFriday } from "@/lib/black-friday";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronRight, Smartphone, Star } from "lucide-react";
 
@@ -110,6 +111,7 @@ function HomePage() {
 
       <TodayPicks />
 
+      {daysUntilBlackFriday() >= -3 && (
       <div className="container-tec pt-6">
         <Link
           to="/black-friday-celulares"
@@ -120,6 +122,7 @@ function HomePage() {
           <span className="text-sm text-slate-200 underline">Ver a lista e evitar desconto falso →</span>
         </Link>
       </div>
+      )}
 
       <EditorialSelection
         productIds={STOREFRONT_PRODUCT_IDS}
