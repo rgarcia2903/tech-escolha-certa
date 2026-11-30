@@ -99,9 +99,9 @@ export const USE_GUIDES: Record<string, UseGuide> = {
   },
   "melhor-celular-para-roblox": {
     slug: "melhor-celular-para-roblox",
-    title: "Melhor celular para jogar Roblox em 2026: barato e sem travar",
+    title: "Celular para Roblox em 2026: o Galaxy A17 roda? E o Moto G17?",
     description:
-      "Qual celular comprar para jogar Roblox sem travar em 2026: uma indicação por faixa de preço, a partir de R$ 900, quanto de memória precisa e quais modelos evitar.",
+      "O Galaxy A17 5G roda Roblox bem; o Moto G17 trava nos mapas cheios. Veja o celular certo por faixa de preço, quanta memória precisa e quais evitar.",
     eyebrow: "Guia por uso · jogos · atualizado em outubro de 2026",
     h1: "Melhor celular para jogar Roblox em 2026",
     shortAnswer:

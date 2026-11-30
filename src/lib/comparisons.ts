@@ -1616,9 +1616,9 @@ export const COMPARISONS: Record<string, Comparison> = {
     slug: "moto-g37-vs-moto-g17",
     a: { id: "moto-g37", name: "Moto G37", reviewPath: "/review/moto-g37" },
     b: { id: "moto-g17", name: "Moto G17", reviewPath: "/review/moto-g17" },
-    title: "Moto G37 ou Moto G17: qual comprar em 2026?",
+    title: "Moto G37 ou Moto G17: qual é melhor? Veredito 2026",
     description:
-      "Moto G37 vs Moto G17: 5G, processador, tela e câmeras dos Motorola mais baratos de 2026. Veja qual comprar até R$ 1.000.",
+      "O Moto G37 ganha em 5G, processador e tela de 120 Hz; o G17, em tela Full HD e selfie. Veja qual comprar e quando o Galaxy A17 5G compensa mais.",
     shortAnswer:
       "O Moto G37, para a maioria: tem 5G, processador bem mais rápido (Dimensity 6300 contra Helio G81) e tela de 120 Hz. O Moto G17 tem tela Full HD mais nítida, câmera ultra-angular e selfie de 32 MP, mas é 4G e mais lento. Mas confira o Galaxy A17 5G: se estiver pelo mesmo preço ou menos, ele é melhor que os dois.",
     alternative: {
