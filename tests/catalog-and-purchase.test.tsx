@@ -39,7 +39,6 @@ const mercadoLivre = [
   ["galaxy-s25-fe", "https://meli.la/1KKtEmb"],
   ["galaxy-a57-5g", "https://meli.la/1jXf2Av"],
   ["iphone-17", "https://meli.la/2nabFeE"],
-  ["iphone-17e", "https://meli.la/2cjYfah"],
   ["poco-x8-pro", "https://meli.la/2Rd56yX"],
   ["moto-g-max", "https://meli.la/2JEAxoM"],
   ["galaxy-a37-5g", "https://meli.la/1c1q6L7"],
@@ -94,7 +93,7 @@ const amazon = [
   ["moto-g17", "https://www.amazon.com.br/dp/B0GKPXSZR6?tag=techescolha03-20"],
 ];
 test("20 Mercado Livre and 32 Amazon addresses preserve exact model identity", () => {
-  assert.equal(OFFERS.length, 63);
+  assert.equal(OFFERS.length, 62);
   for (const [store, pairs] of [
     ["mercado_livre", mercadoLivre],
     ["amazon", amazon],
@@ -292,7 +291,7 @@ test("PR #43 export names remain compatible without duplicating offers", () => {
     assert.equal(current, legacy);
     assert.equal(getOfferByUrl(current)?.productId, id);
   }
-  assert.equal(new Set(OFFERS.map((o) => o.url)).size, 63);
+  assert.equal(new Set(OFFERS.map((o) => o.url)).size, 62);
 });
 
 test("PR #43 candidates remain shared while evaluation models stay unapproved", () => {

@@ -35,7 +35,6 @@ export const GALAXY_A57_AFFILIATE_URL = "https://meli.la/1jXf2Av";
 
 // iPhone: loja oficial Apple (Distribuidor Autorizado) no Mercado Livre, 256 GB, gerados em 29/10/2026.
 export const IPHONE_17_AFFILIATE_URL = "https://meli.la/2nabFeE";
-export const IPHONE_17E_AFFILIATE_URL = "https://meli.la/2cjYfah";
 
 // iPhone na Amazon (vendidos pela Amazon em 29/10/2026).
 export const IPHONE_17_AMAZON_URL = "https://www.amazon.com.br/dp/B0GQW2J4SK?tag=techescolha03-20";

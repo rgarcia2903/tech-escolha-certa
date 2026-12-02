@@ -214,15 +214,6 @@
       "plus"
     ]
   },
-  "IPHONE_17E_AFFILIATE_URL": {
-    "include": [
-      "17e"
-    ],
-    "exclude": [
-      "pro",
-      "16e"
-    ]
-  },
   "IPHONE_17_AMAZON_URL": {
     "include": [
       "iphone 17"
