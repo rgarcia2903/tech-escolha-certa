@@ -10,7 +10,7 @@ export const Route = createFileRoute("/sobre")({
       {
         name: "description",
         content:
-          "Conheça o Tech Escolha Certa, portal editorial independente com reviews, comparativos e guias para ajudar você a comprar tecnologia com mais clareza.",
+          "O Tech Escolha Certa ajuda você a decidir o que comprar em tecnologia para casa: celulares, robôs aspiradores e eletroportáteis, com até quanto vale pagar em cada um.",
       },
       {
         property: "og:title",
@@ -26,12 +26,14 @@ export const Route = createFileRoute("/sobre")({
   component: () => (
     <InfoLayout
       eyebrow="Sobre"
-      title="Tecnologia explicada de forma simples para comprar melhor"
-      intro="O Tech Escolha Certa é um portal editorial independente focado em ajudar você a escolher celulares com mais segurança."
+      title="Tecnologia para casa, sem compra errada"
+      intro="O Tech Escolha Certa ajuda você a decidir o que comprar em tecnologia para o dia a dia: celulares, robôs aspiradores e eletroportáteis como air fryer, aspirador vertical e purificador de ar."
     >
       <p>
-        Nosso objetivo é transformar fichas técnicas, comparativos e diferenças entre modelos em
-        recomendações claras, diretas e úteis para o dia a dia.
+        <strong>Como trabalhamos.</strong> Comparamos fichas técnicas oficiais, manuais e informações
+        dos fabricantes, e dizemos com clareza para quem cada produto serve, quais são os pontos fracos
+        e até quanto vale pagar por ele. Não inventamos testes que não fizemos; quando uma informação
+        não é confirmada em fonte confiável, ela fica de fora.
       </p>
 
       <p>
@@ -44,27 +46,15 @@ export const Route = createFileRoute("/sobre")({
       </p>
 
       <p>
-        Produzimos reviews, guias de compra, rankings e comparativos pensando em pessoas que querem
-        comprar bem, evitar arrependimento e entender qual produto faz mais sentido para o próprio
-        uso.
+        <strong>Como o site se mantém.</strong> Alguns links levam à Amazon e ao Mercado Livre como
+        afiliados: se você comprar por eles, podemos receber uma comissão, sem custo extra para você.
+        Isso não muda a recomendação: se um produto não vale o preço, dizemos. Não somos uma loja; preço,
+        entrega, garantia e atendimento são da loja parceira.
       </p>
 
       <p>
-        Não somos uma loja e não vendemos produtos diretamente. Quando indicamos uma oferta, o
-        usuário é direcionado para a loja parceira responsável pela venda, preço, entrega, garantia
-        e atendimento.
-      </p>
-
-      <p>
-        Algumas páginas podem conter links afiliados. Isso significa que podemos receber comissão
-        caso você compre por meio desses links, sem custo extra para você. Essa possibilidade não
-        altera nossa lógica editorial: buscamos recomendar produtos que façam sentido de verdade.
-      </p>
-
-      <p>
-        Nossa prioridade é responder perguntas práticas: qual celular vale mais a pena, qual modelo
-        tem melhor custo-benefício, qual é melhor para jogos, qual câmera entrega mais segurança e
-        quais escolhas devem ser evitadas.
+        <strong>Preço.</strong> Não mostramos o preço das lojas, porque ele muda a toda hora. Mostramos o
+        preço-alvo, o valor até o qual a compra compensa, e o link para você conferir o preço do dia.
       </p>
 
       <p>

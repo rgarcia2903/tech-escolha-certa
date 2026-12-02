@@ -20,12 +20,12 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title: "Tech Escolha Certa: qual celular comprar em 2026 e até quanto pagar",
+        title: "Tech Escolha Certa: tecnologia para casa e celulares, qual comprar em 2026",
       },
       {
         name: "description",
         content:
-          "Qual celular comprar em 2026? Respostas diretas, com até quanto vale pagar em cada modelo: Samsung, Motorola, Xiaomi, Redmi e Poco. Reviews e comparativos.",
+          "Celulares, robôs aspiradores e eletroportáteis: o que comprar, até quanto pagar e onde conferir o preço na Amazon e no Mercado Livre.",
       },
       {
         name: "keywords",
@@ -34,12 +34,12 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "Tech Escolha Certa | Reviews e comparativos de celulares",
+        content: "Tech Escolha Certa | Tecnologia para casa e celulares",
       },
       {
         property: "og:description",
         content:
-          "Guias editoriais para comparar celulares, encontrar ofertas e escolher o modelo certo para seu perfil.",
+          "Celulares, robôs aspiradores e eletroportáteis: o que comprar, até quanto pagar e onde conferir o preço na Amazon e no Mercado Livre.",
       },
     ],
   }),

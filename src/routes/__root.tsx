@@ -206,13 +206,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
 
         {
-          title: "Tech Escolha Certa | Reviews, Comparativos e Melhores Celulares",
+          title: "Tech Escolha Certa | Tecnologia para casa e celulares: qual comprar",
         },
 
         {
           name: "description",
           content:
-            "Compare celulares antes de comprar. Análises transparentes, rankings atualizados e os modelos custo-benefício que fazem sentido em 2026.",
+            "Celulares, robôs aspiradores e eletroportáteis: o que comprar, até quanto pagar e onde conferir o preço na Amazon e no Mercado Livre.",
         },
 
         {
@@ -237,13 +237,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
         {
           property: "og:title",
-          content: "Tech Escolha Certa | Reviews, Comparativos e Melhores Celulares",
+          content: "Tech Escolha Certa | Tecnologia para casa e celulares: qual comprar",
         },
 
         {
           property: "og:description",
           content:
-            "Reviews reais, comparativos completos e rankings atualizados dos melhores celulares para comprar em 2026.",
+            "Celulares, robôs aspiradores e eletroportáteis: o que comprar, até quanto pagar e onde conferir o preço na Amazon e no Mercado Livre.",
         },
 
         {
@@ -263,7 +263,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
         {
           name: "twitter:title",
-          content: "Tech Escolha Certa | Reviews, Comparativos e Melhores Celulares",
+          content: "Tech Escolha Certa | Tecnologia para casa e celulares: qual comprar",
         },
 
         {
