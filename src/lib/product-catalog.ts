@@ -907,7 +907,6 @@ const ml: [string, string][] = [
   ["galaxy-s25-fe", links.GALAXY_S25_FE_AFFILIATE_URL],
   ["galaxy-a57-5g", links.GALAXY_A57_AFFILIATE_URL],
   ["iphone-17", links.IPHONE_17_AFFILIATE_URL],
-  ["iphone-17e", links.IPHONE_17E_AFFILIATE_URL],
   ["poco-x8-pro", links.POCO_X8_PRO_AFFILIATE_URL],
   ["moto-g-max", links.MOTO_G_MAX_AFFILIATE_URL],
   ["galaxy-a37-5g", links.GALAXY_A37_AFFILIATE_URL],
