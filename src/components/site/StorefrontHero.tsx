@@ -6,16 +6,16 @@ export function StorefrontHero() {
     <section className="storefront-hero">
       <div className="container-tec py-7 md:py-9">
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#BEE7EA]">
-          Tecnologia para o seu dia a dia
+          Tecnologia para casa, sem compra errada
         </p>
         <div className="mt-3 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white md:text-5xl">
-              Qual celular comprar? A gente responde.
+              Qual comprar? A gente responde.
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-200 md:text-base">
-              Veredito direto, até quanto vale pagar em cada modelo e o link para conferir o preço de hoje
-              na Amazon e no Mercado Livre.
+              Celular, robô aspirador, air fryer e mais: veredito direto, até quanto vale pagar e o link para
+              conferir o preço de hoje na Amazon e no Mercado Livre.
             </p>
           </div>
           <a

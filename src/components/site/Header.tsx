@@ -4,14 +4,16 @@ import { Menu, Tag, X } from "lucide-react";
 
 import { SiteSearch } from "@/components/site/SiteSearch";
 
+// Menu "tecnologia para casa": Celulares | Robôs Aspiradores | Eletroportáteis | Ofertas | Guias de Presente.
+// Cada categoria nova entra aqui só quando a primeira página dela estiver no ar.
 const NAV = [
   { to: "/", label: "Home" },
   { to: "/celulares", label: "Celulares" },
-  { to: "/comparativos", label: "Comparativos" },
-  { to: "/guias-de-compra", label: "Guias de Compra" },
 ] as const;
 
 const FEATURED_LINKS = [
+  { to: "/comparativos", label: "Comparativos de celulares" },
+  { to: "/guias-de-compra", label: "Guias de compra de celulares" },
   { to: "/black-friday-celulares", label: "Black Friday: quanto pagar" },
   { to: "/qual-iphone-comprar", label: "Qual iPhone comprar" },
   { to: "/vale-a-pena", label: "Ainda vale a pena?" },
@@ -50,7 +52,7 @@ export function Header() {
               Tech <span className="text-cta">Escolha Certa</span>
             </span>
             <span className="hidden text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground sm:block">
-              Celulares sem compra errada
+              Tecnologia para casa, sem compra errada
             </span>
           </span>
         </Link>
