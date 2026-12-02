@@ -102,3 +102,11 @@ export const EDGE_60_FUSION_AFFILIATE_URL = "https://meli.la/1Cj5csm";
 export const REDMI_15C_AFFILIATE_URL = "https://meli.la/1ALDeef";
 export const POCO_C85_AFFILIATE_URL = "https://meli.la/1BscLvS";
 export const MOTO_G77_AFFILIATE_URL = "https://meli.la/2MToe45";
+
+// Tecnologia para casa: robôs aspiradores (conferidos em 02/12/2026; ML com "Comprar agora").
+export const WAP_W90_AMAZON_URL = "https://www.amazon.com.br/dp/B0B9PSBNYL?tag=techescolha03-20";
+export const WAP_W90_ML_URL = "https://meli.la/2aSJfkj";
+export const PHILCO_PAS26P_AMAZON_URL = "https://www.amazon.com.br/dp/B0CFFY1T8R?tag=techescolha03-20";
+export const PHILCO_PAS26P_ML_URL = "https://meli.la/2436dw4";
+export const XIAOMI_S40C_AMAZON_URL = "https://www.amazon.com.br/dp/B0F4K1H6X5?tag=techescolha03-20";
+export const XIAOMI_S40C_ML_URL = "https://meli.la/1em4Civ";
