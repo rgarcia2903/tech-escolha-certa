@@ -14,7 +14,6 @@ const NAV = [
 const FEATURED_LINKS = [
   { to: "/comparativos", label: "Comparativos de celulares" },
   { to: "/guias-de-compra", label: "Guias de compra de celulares" },
-  { to: "/black-friday-celulares", label: "Black Friday: quanto pagar" },
   { to: "/qual-iphone-comprar", label: "Qual iPhone comprar" },
   { to: "/vale-a-pena", label: "Ainda vale a pena?" },
   { to: "/lancamentos", label: "Lançamentos 2026" },
