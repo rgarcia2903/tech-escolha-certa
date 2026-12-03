@@ -1,10 +1,22 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, BadgeCheck, CircleAlert, MessageCircle, ThumbsDown, ThumbsUp } from "lucide-react";
+import {
+  AirVent,
+  ArrowUpRight,
+  BadgeCheck,
+  CircleAlert,
+  Coffee,
+  CookingPot,
+  Disc3,
+  MessageCircle,
+  ThumbsDown,
+  ThumbsUp,
+  Wind,
+} from "lucide-react";
 import { AuthorByline } from "@/components/site/AuthorByline";
 import { FaqJsonLd } from "@/components/site/FaqJsonLd";
 import { trackAffiliateClick } from "@/lib/analytics";
 import { formatBRL } from "@/lib/fair-prices";
-import { getHomeProduct, type HomeProduct } from "@/lib/home-products";
+import { getHomeProduct, type HomeCategory, type HomeProduct } from "@/lib/home-products";
 import { OFFERS_CHANNEL } from "@/lib/site-config";
 
 /**
@@ -77,6 +89,31 @@ function StoreButtons({ product, pageType, placement }: { product: HomeProduct; 
   );
 }
 
+const CATEGORY_ICON: Record<HomeCategory, typeof Disc3> = {
+  "robo-aspirador": Disc3,
+  "air-fryer": CookingPot,
+  "aspirador-vertical": Wind,
+  "purificador-de-ar": AirVent,
+  cafeteira: Coffee,
+};
+
+/**
+ * Ícone da categoria no lugar da foto. Foto de produto só entra pelo controle central de licenças
+ * (product-media.ts / ProductMedia.tsx) quando houver uso autorizado.
+ */
+function ProductVisual({ product, size }: { product: HomeProduct; size: "lg" | "sm" }) {
+  const box = size === "lg" ? "h-28 w-28 sm:h-36 sm:w-36" : "h-20 w-20";
+  const Icon = CATEGORY_ICON[product.category];
+  return (
+    <div
+      className={`${box} flex shrink-0 items-center justify-center rounded-2xl bg-[#E6F2F3] text-[#0F3F4A]`}
+      aria-hidden
+    >
+      <Icon className={size === "lg" ? "h-12 w-12 sm:h-16 sm:w-16" : "h-9 w-9"} strokeWidth={1.5} />
+    </div>
+  );
+}
+
 function AffiliateNotice() {
   return (
     <p className="mt-3 text-xs leading-5 text-slate-500">
@@ -100,20 +137,30 @@ export function MoneyPage(props: MoneyPageProps) {
     <main className="bg-[#F8F6F1] pb-16">
       <FaqJsonLd faq={props.faq} />
 
-      <section className="bg-[#0F3F4A] text-white">
-        <div className="container-tec py-10">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#BEE7EA]">{props.eyebrow}</p>
-          <h1 className="mt-3 max-w-3xl text-3xl font-extrabold tracking-tight text-white md:text-5xl">{props.title}</h1>
+      <section className="border-b border-slate-200 bg-white">
+        <div className="container-tec py-6 sm:py-10">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#8B5A2B]">{props.eyebrow}</p>
+          <h1 className="mt-2 max-w-3xl text-2xl font-extrabold tracking-tight text-[#0F3F4A] sm:text-4xl">
+            {props.title}
+          </h1>
           {pick && (
-            <div className="mt-6 max-w-3xl rounded-2xl bg-white/10 p-5 ring-1 ring-white/20">
-              <p className="flex items-start gap-2 text-base leading-7">
-                <BadgeCheck className="mt-1 h-5 w-5 shrink-0 text-[#BEE7EA]" aria-hidden />
-                <span>
-                  <strong>Nossa escolha: {pick.name}</strong>, porque {props.pick.why} Vale a pena até{" "}
-                  <strong>{formatBRL(pick.targetPrice)}</strong>.
-                </span>
-              </p>
+            <div className="mt-5 max-w-3xl rounded-3xl bg-[#F8F6F1] p-4 ring-1 ring-[#E3DCCB] sm:p-6">
+              <div className="flex items-center gap-4">
+                <ProductVisual product={pick} size="lg" />
+                <div className="min-w-0">
+                  <p className="inline-flex items-center gap-1 rounded-full bg-[#0F3F4A] px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
+                    <BadgeCheck className="h-3.5 w-3.5" aria-hidden /> Nossa escolha
+                  </p>
+                  <p className="mt-2 text-xl font-extrabold leading-tight text-[#0F3F4A] sm:text-2xl">{pick.name}</p>
+                  <p className="mt-1 text-sm text-slate-700">
+                    Vale a pena até <strong className="text-base text-[#8B5A2B]">{formatBRL(pick.targetPrice)}</strong>
+                  </p>
+                </div>
+              </div>
               <StoreButtons product={pick} pageType={props.pageType} placement="money_pick" />
+              <p className="mt-4 text-sm leading-6 text-slate-700">
+                <strong>Por quê:</strong> {props.pick.why}
+              </p>
             </div>
           )}
         </div>
@@ -127,7 +174,26 @@ export function MoneyPage(props: MoneyPageProps) {
           <h2 id="comparacao" className="text-2xl font-extrabold text-[#0F3F4A] sm:text-3xl">
             Comparação rápida
           </h2>
-          <div className="mt-4 overflow-x-auto rounded-2xl bg-white shadow-sm ring-1 ring-slate-200">
+          <ul className="mt-4 space-y-3 md:hidden">
+            {items.map(({ item, product }) => (
+              <li key={product.id}>
+                <a
+                  href={`#${product.id}`}
+                  className="flex items-center gap-3 rounded-2xl bg-white p-3 shadow-sm ring-1 ring-slate-200"
+                >
+                  <ProductVisual product={product} size="sm" />
+                  <span className="min-w-0">
+                    <span className="block text-xs font-bold uppercase tracking-wide text-[#8B5A2B]">{item.role}</span>
+                    <span className="block font-bold text-[#0F3F4A]">{product.name}</span>
+                    <span className="block text-sm text-slate-700">
+                      Até <strong>{formatBRL(product.targetPrice)}</strong> · {item.highlight}
+                    </span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-4 hidden overflow-x-auto rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 md:block">
             <table className="w-full min-w-[640px] text-left text-sm">
               <thead className="bg-slate-50 text-xs uppercase tracking-wide text-slate-600">
                 <tr>
@@ -165,10 +231,18 @@ export function MoneyPage(props: MoneyPageProps) {
             id={product.id}
             className="mt-10 scroll-mt-24 rounded-3xl bg-white p-6 shadow-sm ring-1 ring-slate-200"
           >
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8B5A2B]">
-              {i + 1}. {item.role}
-            </p>
-            <h2 className="mt-2 text-2xl font-extrabold text-[#0F3F4A]">{product.name}</h2>
+            <div className="flex items-center gap-4">
+              <ProductVisual product={product} size="sm" />
+              <div className="min-w-0">
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8B5A2B]">
+                  {i + 1}. {item.role}
+                </p>
+                <h2 className="mt-1 text-xl font-extrabold text-[#0F3F4A] sm:text-2xl">{product.name}</h2>
+                <p className="mt-1 text-sm text-slate-700">
+                  Vale a pena até <strong className="text-[#8B5A2B]">{formatBRL(product.targetPrice)}</strong>
+                </p>
+              </div>
+            </div>
             <p className="mt-3 leading-7 text-slate-700">{item.review}</p>
             <p className="mt-3 text-sm text-slate-700">
               <strong>Para quem é:</strong> {item.forWhom}
