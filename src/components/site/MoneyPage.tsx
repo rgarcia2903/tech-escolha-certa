@@ -35,7 +35,8 @@ export type MoneyPageProps = {
   eyebrow: string;
   title: string;
   reviewedAt: string;
-  pick: { productId: string; why: string };
+  /** label: texto do selo (padrão "Nossa escolha"); ex.: "Vale a pena, com ressalvas". */
+  pick: { productId: string; why: string; label?: string };
   items: MoneyPageItem[];
   howToChoose: { title: string; text: string }[];
   faq: { question: string; answer: string }[];
@@ -131,7 +132,7 @@ export function MoneyPage(props: MoneyPageProps) {
                 <ProductVisual product={pick} size="lg" />
                 <div className="min-w-0">
                   <p className="inline-flex items-center gap-1 rounded-full bg-[#0F3F4A] px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
-                    <BadgeCheck className="h-3.5 w-3.5" aria-hidden /> Nossa escolha
+                    <BadgeCheck className="h-3.5 w-3.5" aria-hidden /> {props.pick.label ?? "Nossa escolha"}
                   </p>
                   <p className="mt-2 text-xl font-extrabold leading-tight text-[#0F3F4A] sm:text-2xl">{pick.name}</p>
                   <p className="mt-1 text-sm text-slate-700">

@@ -84,6 +84,8 @@ const PROPS: MoneyPageProps = {
     },
   ],
   related: [
+    { label: "WAP W90 vale a pena?", to: "/wap-robot-w90-vale-a-pena" },
+    { label: "Philco PAS26P vale a pena?", to: "/philco-pas26p-vale-a-pena" },
     { label: "Melhor robô aspirador custo-benefício", to: "/melhor-robo-aspirador-custo-beneficio" },
     { label: "Presentes de Natal de tecnologia para casa", to: "/presentes-de-natal-tecnologia-para-casa" },
   ],

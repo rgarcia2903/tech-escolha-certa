@@ -122,6 +122,8 @@ const PROPS: MoneyPageProps = {
     },
   ],
   related: [
+    { label: "Philco PAS26P vale a pena?", to: "/philco-pas26p-vale-a-pena" },
+    { label: "WAP W90 vale a pena?", to: "/wap-robot-w90-vale-a-pena" },
     { label: "Philco PAS26P ou WAP W90: qual comprar", to: "/philco-pas26p-ou-wap-w90" },
     { label: "Presentes de Natal de tecnologia para casa", to: "/presentes-de-natal-tecnologia-para-casa" },
     { label: "Celulares: qual comprar", to: "/celulares" },
