@@ -103,7 +103,7 @@ export function MoneyPage(props: MoneyPageProps) {
       <section className="bg-[#0F3F4A] text-white">
         <div className="container-tec py-10">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#BEE7EA]">{props.eyebrow}</p>
-          <h1 className="mt-3 max-w-3xl text-3xl font-extrabold tracking-tight md:text-5xl">{props.title}</h1>
+          <h1 className="mt-3 max-w-3xl text-3xl font-extrabold tracking-tight text-white md:text-5xl">{props.title}</h1>
           {pick && (
             <div className="mt-6 max-w-3xl rounded-2xl bg-white/10 p-5 ring-1 ring-white/20">
               <p className="flex items-start gap-2 text-base leading-7">
@@ -116,11 +116,11 @@ export function MoneyPage(props: MoneyPageProps) {
               <StoreButtons product={pick} pageType={props.pageType} placement="money_pick" />
             </div>
           )}
-          <AuthorByline reviewedAt={props.reviewedAt} className="mt-6 text-slate-200" />
         </div>
       </section>
 
       <div className="container-tec">
+        <AuthorByline reviewedAt={props.reviewedAt} className="mt-6" />
         <AffiliateNotice />
 
         <section aria-labelledby="comparacao" className="mt-10">
