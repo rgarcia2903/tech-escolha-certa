@@ -119,6 +119,7 @@ const PROPS: MoneyPageProps = {
     },
   ],
   related: [
+    { label: "Melhor air fryer custo-benefício", to: "/melhor-air-fryer-custo-beneficio" },
     { label: "Melhor robô aspirador custo-benefício", to: "/melhor-robo-aspirador-custo-beneficio" },
     { label: "Celulares: qual comprar", to: "/celulares" },
   ],
