@@ -666,5 +666,66 @@
       "h50",
       "kit"
     ]
+  },
+  "MONDIAL_AFN40BI_AMAZON_URL": {
+    "include": [
+      "afn-40"
+    ],
+    "exclude": [
+      "afn-50",
+      "afn-60",
+      "resistencia"
+    ]
+  },
+  "MONDIAL_AFN40BI_ML_URL": {
+    "include": [
+      "afn-40"
+    ],
+    "exclude": [
+      "afn-50",
+      "afn-60",
+      "resistencia"
+    ]
+  },
+  "WALITA_NA130_AMAZON_URL": {
+    "include": [
+      "1000"
+    ],
+    "exclude": [
+      "2000",
+      "3000",
+      "na150",
+      "na120"
+    ]
+  },
+  "WALITA_NA130_ML_URL": {
+    "include": [
+      "na130"
+    ],
+    "exclude": [
+      "na150",
+      "na120",
+      "na230"
+    ]
+  },
+  "PHILCO_PFR2200P_AMAZON_URL": {
+    "include": [
+      "pfr2200"
+    ],
+    "exclude": [
+      "pfr2000",
+      "paf11",
+      "paf15"
+    ]
+  },
+  "PHILCO_PFR2200P_ML_URL": {
+    "include": [
+      "pfr2200"
+    ],
+    "exclude": [
+      "pfr2000",
+      "paf11",
+      "paf15"
+    ]
   }
 }
