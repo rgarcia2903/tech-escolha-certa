@@ -34,6 +34,8 @@ export type HomeProduct = {
   links: { amazon?: string; mercadoLivre?: string };
   /** Data da última conferência da ficha (AAAA-MM-DD). */
   checkedAt: string;
+  /** Formato para a ilustração genérica, quando difere do padrão da categoria. */
+  illustration?: "air-fryer-forno";
 };
 
 const W90_MANUAL = "https://mais.wap.ind.br/produtos/ROBOT-W90/Robot-W90-Manual-REV.00.pdf";
@@ -158,6 +160,7 @@ export const HOME_PRODUCTS: HomeProduct[] = [
     sources: [{ label: "Ficha técnica do PFR2200P (Britânia/Philco)", url: PFR2200P_FICHA }],
     links: { amazon: links.PHILCO_PFR2200P_AMAZON_URL, mercadoLivre: links.PHILCO_PFR2200P_ML_URL },
     checkedAt: "2026-12-03",
+    illustration: "air-fryer-forno",
   },
 ];
 

@@ -1,22 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import {
-  AirVent,
-  ArrowUpRight,
-  BadgeCheck,
-  CircleAlert,
-  Coffee,
-  CookingPot,
-  Disc3,
-  MessageCircle,
-  ThumbsDown,
-  ThumbsUp,
-  Wind,
-} from "lucide-react";
+import { ArrowUpRight, BadgeCheck, CircleAlert, MessageCircle, ThumbsDown, ThumbsUp } from "lucide-react";
+import { ProductIllustration } from "@/components/site/ProductIllustration";
 import { AuthorByline } from "@/components/site/AuthorByline";
 import { FaqJsonLd } from "@/components/site/FaqJsonLd";
 import { trackAffiliateClick } from "@/lib/analytics";
 import { formatBRL } from "@/lib/fair-prices";
-import { getHomeProduct, type HomeCategory, type HomeProduct } from "@/lib/home-products";
+import { getHomeProduct, type HomeProduct } from "@/lib/home-products";
 import { OFFERS_CHANNEL } from "@/lib/site-config";
 
 /**
@@ -89,28 +78,21 @@ function StoreButtons({ product, pageType, placement }: { product: HomeProduct; 
   );
 }
 
-const CATEGORY_ICON: Record<HomeCategory, typeof Disc3> = {
-  "robo-aspirador": Disc3,
-  "air-fryer": CookingPot,
-  "aspirador-vertical": Wind,
-  "purificador-de-ar": AirVent,
-  cafeteira: Coffee,
-};
-
 /**
- * Ícone da categoria no lugar da foto. Foto de produto só entra pelo controle central de licenças
- * (product-media.ts / ProductMedia.tsx) quando houver uso autorizado.
+ * Ilustração genérica do tipo de aparelho no lugar da foto. Foto de produto só entra pelo controle central
+ * de licenças (product-media.ts / ProductMedia.tsx) quando houver uso autorizado.
  */
 function ProductVisual({ product, size }: { product: HomeProduct; size: "lg" | "sm" }) {
-  const box = size === "lg" ? "h-28 w-28 sm:h-36 sm:w-36" : "h-20 w-20";
-  const Icon = CATEGORY_ICON[product.category];
+  const box = size === "lg" ? "h-32 w-32 sm:h-40 sm:w-40" : "h-20 w-20";
   return (
-    <div
-      className={`${box} flex shrink-0 items-center justify-center rounded-2xl bg-[#E6F2F3] text-[#0F3F4A]`}
-      aria-hidden
-    >
-      <Icon className={size === "lg" ? "h-12 w-12 sm:h-16 sm:w-16" : "h-9 w-9"} strokeWidth={1.5} />
-    </div>
+    <figure className="shrink-0">
+      <div className={`${box} rounded-2xl bg-[#E6F2F3] p-1`}>
+        <ProductIllustration kind={product.illustration ?? product.category} className="h-full w-full" />
+      </div>
+      {size === "lg" && (
+        <figcaption className="mt-1 text-center text-[10px] uppercase tracking-wide text-slate-400">Ilustração</figcaption>
+      )}
+    </figure>
   );
 }
 
