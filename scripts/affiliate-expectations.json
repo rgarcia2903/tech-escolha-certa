@@ -599,5 +599,72 @@
       "edge 50",
       "edge 70"
     ]
+  },
+  "WAP_W90_AMAZON_URL": {
+    "include": [
+      "w90"
+    ],
+    "exclude": [
+      "w100",
+      "w200",
+      "w310",
+      "pano mop reposicao",
+      "refil"
+    ]
+  },
+  "WAP_W90_ML_URL": {
+    "include": [
+      "w90"
+    ],
+    "exclude": [
+      "w100",
+      "w200",
+      "w310",
+      "refil"
+    ]
+  },
+  "PHILCO_PAS26P_AMAZON_URL": {
+    "include": [
+      "pas26p"
+    ],
+    "exclude": [
+      "pas23",
+      "pas28p",
+      "filtro",
+      "vedacao"
+    ]
+  },
+  "PHILCO_PAS26P_ML_URL": {
+    "include": [
+      "pas26p"
+    ],
+    "exclude": [
+      "pas23",
+      "pas28p",
+      "filtro",
+      "vedacao"
+    ]
+  },
+  "XIAOMI_S40C_AMAZON_URL": {
+    "include": [
+      "s40c"
+    ],
+    "exclude": [
+      "s40 pro",
+      "h40",
+      "h50",
+      "kit"
+    ]
+  },
+  "XIAOMI_S40C_ML_URL": {
+    "include": [
+      "s40c"
+    ],
+    "exclude": [
+      "s40 pro",
+      "h40",
+      "h50",
+      "kit"
+    ]
   }
 }

@@ -9,6 +9,7 @@ import { SiteSearch } from "@/components/site/SiteSearch";
 const NAV = [
   { to: "/", label: "Home" },
   { to: "/celulares", label: "Celulares" },
+  { to: "/melhor-robo-aspirador-custo-beneficio", label: "Robôs Aspiradores" },
 ] as const;
 
 const FEATURED_LINKS = [
