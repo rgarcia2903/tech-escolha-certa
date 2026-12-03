@@ -122,6 +122,8 @@ const PROPS: MoneyPageProps = {
     },
   ],
   related: [
+    { label: "Philco PAS26P ou WAP W90: qual comprar", to: "/philco-pas26p-ou-wap-w90" },
+    { label: "Presentes de Natal de tecnologia para casa", to: "/presentes-de-natal-tecnologia-para-casa" },
     { label: "Celulares: qual comprar", to: "/celulares" },
     { label: "Sobre o Tech Escolha Certa", to: "/sobre" },
   ],
