@@ -34,11 +34,6 @@ export type HomeProduct = {
   links: { amazon?: string; mercadoLivre?: string };
   /** Data da última conferência da ficha (AAAA-MM-DD). */
   checkedAt: string;
-  /**
-   * Foto do produto, só com uso autorizado (ex.: imagem servida pela própria loja dentro das regras do
-   * programa de afiliados, ou foto cedida pelo fabricante). Sem foto, a página mostra um ícone da categoria.
-   */
-  image?: { src: string; alt: string; credit: string };
 };
 
 const W90_MANUAL = "https://mais.wap.ind.br/produtos/ROBOT-W90/Robot-W90-Manual-REV.00.pdf";

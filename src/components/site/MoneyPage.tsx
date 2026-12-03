@@ -97,21 +97,12 @@ const CATEGORY_ICON: Record<HomeCategory, typeof Disc3> = {
   cafeteira: Coffee,
 };
 
-/** Foto autorizada do produto ou, sem ela, um ícone da categoria (nunca foto sem direito de uso). */
+/**
+ * Ícone da categoria no lugar da foto. Foto de produto só entra pelo controle central de licenças
+ * (product-media.ts / ProductMedia.tsx) quando houver uso autorizado.
+ */
 function ProductVisual({ product, size }: { product: HomeProduct; size: "lg" | "sm" }) {
   const box = size === "lg" ? "h-28 w-28 sm:h-36 sm:w-36" : "h-20 w-20";
-  if (product.image) {
-    return (
-      <figure className={`${box} shrink-0 overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200`}>
-        <img
-          src={product.image.src}
-          alt={product.image.alt}
-          loading={size === "lg" ? "eager" : "lazy"}
-          className="h-full w-full object-contain p-2"
-        />
-      </figure>
-    );
-  }
   const Icon = CATEGORY_ICON[product.category];
   return (
     <div
@@ -306,7 +297,6 @@ export function MoneyPage(props: MoneyPageProps) {
                 .
               </p>
             )}
-            {product.image && <p className="mt-1 text-xs text-slate-500">Foto: {product.image.credit}.</p>}
           </article>
         ))}
 
