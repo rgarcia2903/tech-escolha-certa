@@ -110,3 +110,11 @@ export const PHILCO_PAS26P_AMAZON_URL = "https://www.amazon.com.br/dp/B0CFFY1T8R
 export const PHILCO_PAS26P_ML_URL = "https://meli.la/2436dw4";
 export const XIAOMI_S40C_AMAZON_URL = "https://www.amazon.com.br/dp/B0F4K1H6X5?tag=techescolha03-20";
 export const XIAOMI_S40C_ML_URL = "https://meli.la/1em4Civ";
+
+// Tecnologia para casa: air fryers (conferidos em 03/12/2026; ML com "Comprar agora").
+export const MONDIAL_AFN40BI_AMAZON_URL = "https://www.amazon.com.br/dp/B093MK3Z12?tag=techescolha03-20";
+export const MONDIAL_AFN40BI_ML_URL = "https://meli.la/1aA92hM";
+export const WALITA_NA130_AMAZON_URL = "https://www.amazon.com.br/dp/B0D98VK8PP?tag=techescolha03-20";
+export const WALITA_NA130_ML_URL = "https://meli.la/1WQ41Nt";
+export const PHILCO_PFR2200P_AMAZON_URL = "https://www.amazon.com.br/dp/B08R93TVRG?tag=techescolha03-20";
+export const PHILCO_PFR2200P_ML_URL = "https://meli.la/2trZVrV";

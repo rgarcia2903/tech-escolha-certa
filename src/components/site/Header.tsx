@@ -10,6 +10,7 @@ const NAV = [
   { to: "/", label: "Home" },
   { to: "/celulares", label: "Celulares" },
   { to: "/melhor-robo-aspirador-custo-beneficio", label: "Robôs Aspiradores" },
+  { to: "/presentes-de-natal-tecnologia-para-casa", label: "Guias de Presente" },
 ] as const;
 
 const FEATURED_LINKS = [

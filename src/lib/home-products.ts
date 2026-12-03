@@ -39,6 +39,9 @@ export type HomeProduct = {
 const W90_MANUAL = "https://mais.wap.ind.br/produtos/ROBOT-W90/Robot-W90-Manual-REV.00.pdf";
 const PAS26P_FICHA = "https://suporte.britania.com.br/hc/pt-br/article_attachments/45656094578580";
 const S40C_PAGE = "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40c/";
+const AFN40_PAGE = "https://www.mondial.com.br/fritadeira-sem-oleo-air-fryer-4-litros-afn-40-bi-mondial/p";
+const NA130_PAGE = "https://www.walita.com.br/fritadeira-airfryer-serie-1000-xl-philips-walita-preta-1700w-na130-na130_00/p";
+const PFR2200P_FICHA = "https://suporte.britania.com.br/hc/pt-br/article_attachments/45667040943892";
 
 export const HOME_PRODUCTS: HomeProduct[] = [
   {
@@ -99,6 +102,62 @@ export const HOME_PRODUCTS: HomeProduct[] = [
     sources: [{ label: "Página oficial do S40C (Xiaomi Brasil)", url: S40C_PAGE }],
     links: { amazon: links.XIAOMI_S40C_AMAZON_URL, mercadoLivre: links.XIAOMI_S40C_ML_URL },
     checkedAt: "2026-12-02",
+  },
+  {
+    id: "mondial-afn-40-bi",
+    name: "Mondial Family AFN-40-BI",
+    brand: "Mondial",
+    category: "air-fryer",
+    targetPrice: 280,
+    specs: [
+      ["Capacidade", "4 litros, cesto quadrado"],
+      ["Potência", "1.500 W"],
+      ["Temperatura", "Até 200 °C"],
+      ["Timer", "60 minutos, com aviso sonoro e desligamento automático"],
+      ["Limpeza", "Cuba e cesto removíveis, antiaderente Duraflon"],
+      ["Garantia", "1 ano"],
+    ],
+    sources: [{ label: "Página oficial da AFN-40-BI (Mondial)", url: AFN40_PAGE }],
+    links: { amazon: links.MONDIAL_AFN40BI_AMAZON_URL, mercadoLivre: links.MONDIAL_AFN40BI_ML_URL },
+    checkedAt: "2026-12-03",
+  },
+  {
+    id: "walita-na130",
+    name: "Philips Walita Série 1000 XL (NA130)",
+    brand: "Philips Walita",
+    category: "air-fryer",
+    targetPrice: 380,
+    specs: [
+      ["Capacidade", "6,2 litros (até 1,2 kg de alimento), para 1 a 6 pessoas"],
+      ["Potência", "1.700 W"],
+      ["Temperatura", "80 a 200 °C"],
+      ["Timer", "60 minutos, com desligamento automático"],
+      ["Limpeza", "Grelha removível e antiaderente; peças removíveis vão à lava-louças"],
+      ["Garantia", "2 anos"],
+    ],
+    sources: [{ label: "Página oficial da NA130 (Philips Walita)", url: NA130_PAGE }],
+    links: { amazon: links.WALITA_NA130_AMAZON_URL, mercadoLivre: links.WALITA_NA130_ML_URL },
+    checkedAt: "2026-12-03",
+  },
+  {
+    id: "philco-pfr2200p",
+    name: "Philco Air Fry Oven PFR2200P",
+    brand: "Philco",
+    category: "air-fryer",
+    targetPrice: 450,
+    specs: [
+      ["Capacidade", "12 litros (forno), cesto de 3,5 litros"],
+      ["Potência", "1.800 W"],
+      ["Temperatura", "80 a 200 °C; desidratar de 30 a 80 °C"],
+      ["Timer", "90 minutos, com desligamento automático"],
+      ["Painel", "Digital, 9 funções pré-programadas"],
+      ["Acessórios", "2 assadeiras perfuradas, cesto antiaderente e bandeja coletora"],
+      ["Tomada", "127 V pede tomada de 16 A; 220 V, tomada de 10 A"],
+      ["Garantia", "1 ano"],
+    ],
+    sources: [{ label: "Ficha técnica do PFR2200P (Britânia/Philco)", url: PFR2200P_FICHA }],
+    links: { amazon: links.PHILCO_PFR2200P_AMAZON_URL, mercadoLivre: links.PHILCO_PFR2200P_ML_URL },
+    checkedAt: "2026-12-03",
   },
 ];
 
