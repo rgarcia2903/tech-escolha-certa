@@ -7,9 +7,8 @@ import { MoneyPage, type MoneyPageProps } from "@/components/site/MoneyPage";
 const PAGE_TITLE = "Melhor robô aspirador custo-benefício em 2026: qual comprar";
 const PAGE_DESCRIPTION =
   "Qual robô aspirador comprar em 2026? Philco PAS26P, WAP Robot W90 ou Xiaomi S40C: veja para quem é cada um, até quanto pagar e onde conferir o preço na Amazon e no Mercado Livre.";
-const PATH = "/melhor-robo-aspirador-custo-beneficio";
 
-export const Route = createFileRoute(PATH)({
+export const Route = createFileRoute("/melhor-robo-aspirador-custo-beneficio")({
   head: () => ({
     meta: [
       { title: PAGE_TITLE },
