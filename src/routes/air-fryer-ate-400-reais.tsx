@@ -95,6 +95,7 @@ const PROPS: MoneyPageProps = {
     },
   ],
   related: [
+    { label: "Air fryer de 4 ou 5 litros?", to: "/air-fryer-4-ou-5-litros" },
     { label: "Melhor air fryer custo-benefício", to: "/melhor-air-fryer-custo-beneficio" },
     { label: "Presentes de Natal de tecnologia para casa", to: "/presentes-de-natal-tecnologia-para-casa" },
   ],
