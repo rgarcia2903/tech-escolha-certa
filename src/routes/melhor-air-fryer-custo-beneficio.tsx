@@ -102,6 +102,7 @@ const PROPS: MoneyPageProps = {
     },
   ],
   related: [
+    { label: "Air fryer até R$ 400", to: "/air-fryer-ate-400-reais" },
     { label: "Presentes de Natal de tecnologia para casa", to: "/presentes-de-natal-tecnologia-para-casa" },
     { label: "Melhor robô aspirador custo-benefício", to: "/melhor-robo-aspirador-custo-beneficio" },
   ],

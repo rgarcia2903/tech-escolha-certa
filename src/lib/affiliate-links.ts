@@ -118,3 +118,7 @@ export const WALITA_NA130_AMAZON_URL = "https://www.amazon.com.br/dp/B0D98VK8PP?
 export const WALITA_NA130_ML_URL = "https://meli.la/1WQ41Nt";
 export const PHILCO_PFR2200P_AMAZON_URL = "https://www.amazon.com.br/dp/B08R93TVRG?tag=techescolha03-20";
 export const PHILCO_PFR2200P_ML_URL = "https://meli.la/2trZVrV";
+
+// Air fryer Mondial AFN-50-BI (conferido em 04/12/2026; ML com "Comprar agora").
+export const MONDIAL_AFN50BI_AMAZON_URL = "https://www.amazon.com.br/dp/B08HZBX16R?tag=techescolha03-20";
+export const MONDIAL_AFN50BI_ML_URL = "https://meli.la/1nKVDj7";

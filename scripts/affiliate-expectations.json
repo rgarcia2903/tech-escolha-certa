@@ -727,5 +727,27 @@
       "paf11",
       "paf15"
     ]
+  },
+  "MONDIAL_AFN50BI_AMAZON_URL": {
+    "include": [
+      "afn-50"
+    ],
+    "exclude": [
+      "afn-40",
+      "afn-80",
+      "botao",
+      "knob"
+    ]
+  },
+  "MONDIAL_AFN50BI_ML_URL": {
+    "include": [
+      "afn-50"
+    ],
+    "exclude": [
+      "afn-40",
+      "afn-80",
+      "botao",
+      "knob"
+    ]
   }
 }
