@@ -42,6 +42,7 @@ const W90_MANUAL = "https://mais.wap.ind.br/produtos/ROBOT-W90/Robot-W90-Manual-
 const PAS26P_FICHA = "https://suporte.britania.com.br/hc/pt-br/article_attachments/45656094578580";
 const S40C_PAGE = "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40c/";
 const AFN40_PAGE = "https://www.mondial.com.br/fritadeira-sem-oleo-air-fryer-4-litros-afn-40-bi-mondial/p";
+const AFN50_PAGE = "https://www.mondial.com.br/fritadeira-sem-oleo-air-fryer-5l-mondial-preto-inox-1900w-afn-50-bi/p";
 const NA130_PAGE = "https://www.walita.com.br/fritadeira-airfryer-serie-1000-xl-philips-walita-preta-1700w-na130-na130_00/p";
 const PFR2200P_FICHA = "https://suporte.britania.com.br/hc/pt-br/article_attachments/45667040943892";
 
@@ -161,6 +162,24 @@ export const HOME_PRODUCTS: HomeProduct[] = [
     links: { amazon: links.PHILCO_PFR2200P_AMAZON_URL, mercadoLivre: links.PHILCO_PFR2200P_ML_URL },
     checkedAt: "2026-12-03",
     illustration: "air-fryer-forno",
+  },
+  {
+    id: "mondial-afn-50-bi",
+    name: "Mondial Grand Family AFN-50-BI",
+    brand: "Mondial",
+    category: "air-fryer",
+    targetPrice: 320,
+    specs: [
+      ["Capacidade", "5 litros, cesto quadrado"],
+      ["Potência", "1.900 W"],
+      ["Temperatura", "Até 200 °C"],
+      ["Timer", "60 minutos, com aviso sonoro e desligamento automático"],
+      ["Limpeza", "Cuba e cesto removíveis, antiaderente Duraflon"],
+      ["Garantia", "1 ano"],
+    ],
+    sources: [{ label: "Página oficial da AFN-50-BI (Mondial)", url: AFN50_PAGE }],
+    links: { amazon: links.MONDIAL_AFN50BI_AMAZON_URL, mercadoLivre: links.MONDIAL_AFN50BI_ML_URL },
+    checkedAt: "2026-12-04",
   },
 ];
 
