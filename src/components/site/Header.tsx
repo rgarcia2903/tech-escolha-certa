@@ -11,7 +11,6 @@ const NAV = [
   { to: "/celulares", label: "Celulares" },
   { to: "/melhor-robo-aspirador-custo-beneficio", label: "Robôs Aspiradores" },
   { to: "/melhor-air-fryer-custo-beneficio", label: "Air Fryers" },
-  { to: "/presentes-de-natal-tecnologia-para-casa", label: "Guias de Presente" },
 ] as const;
 
 const FEATURED_LINKS = [
